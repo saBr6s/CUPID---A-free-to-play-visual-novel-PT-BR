@@ -1,0 +1,21 @@
+1. Localizando o jogo na steam
+
+Abra sua Biblioteca Steam.
+
+Clique com o botão direito sobre o nome do jogo.
+
+Vá em Gerenciar > Explorar arquivos locais.
+
+Uma janela de pastas do seu computador será aberta.
+
+2. Instale a tradução
+
+Pegue a pasta game que você baixou.
+
+Arraste-a ou cole para dentro da pasta principal do jogo.
+
+O Windows perguntará se você deseja "Substituir os arquivos no destino". Clique em Sim/Substituir.
+
+Se for a primeira vez que você joga: O jogo detectará as novas configurações e deverá iniciar automaticamente em Português.
+
+Se o jogo abrir em Inglês: 1. Vá ao menu principal e clique em Preferences. Procure pela seção Language. Selecione a opção Português.
