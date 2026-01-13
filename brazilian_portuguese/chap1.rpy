@@ -2316,7 +2316,7 @@ translate brazilian_portuguese chap1_2eba8938:
 # game/chap1.rpy:773
 translate brazilian_portuguese chap1_d41d8cd9:
     # nvl clear
-    # nvl clear
+    nvl clear
 
 # game/chap1.rpy:777
 translate brazilian_portuguese chap1_4c75464b:
@@ -2326,7 +2326,7 @@ translate brazilian_portuguese chap1_4c75464b:
 # game/chap1.rpy:778
 translate brazilian_portuguese chap1_d41d8cd9_1:
     # nvl clear
-    # nvl clear
+    nvl clear
 
 # game/chap1.rpy:780
 translate brazilian_portuguese chap1_e9906be4:
@@ -2336,7 +2336,7 @@ translate brazilian_portuguese chap1_e9906be4:
 # game/chap1.rpy:781
 translate brazilian_portuguese chap1_d41d8cd9_2:
     # nvl clear
-    # nvl clear
+    nvl clear
 
 # game/chap1.rpy:784
 translate brazilian_portuguese chap1_de43dce9:

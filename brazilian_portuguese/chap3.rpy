@@ -2186,7 +2186,7 @@ translate brazilian_portuguese chap3_054fca15:
 # game/chap3.rpy:769
 translate brazilian_portuguese chap3_d41d8cd9:
     # nvl clear
-    # nvl clear
+    nvl clear
 
 # game/chap3.rpy:771
 translate brazilian_portuguese chap3_fe2b7b44:
